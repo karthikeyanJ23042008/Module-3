@@ -12,9 +12,20 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+```
+s = "google"
+rev = s[::-1]
 
-Add code here
+if s == rev:
+    print(f'"{s}" is a palindrome')
+else:
+    print(f'"{s}" is not a palindrome')
+```
 
 ## Output
+```
+"google" is not a palindrome
+```
 
 ## Result
+Thus the Python program to check whether the string `"google"` is a palindrome or not, without using built-in palindrome checking functions  is written.
